@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catena Adventus — 2,000 years of Catholic commentary on Advent II</title>
+  <meta name="description" content="A golden chain of Catholic commentary on the readings for the Second Sunday of Advent, Year B (6 December 2026). Fourteen voices, from Irenaeus in the second century to Pope Leo XIV, with verse-by-verse sources.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the readings</a>
+
+  <header class="site-head">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <div>
+        <div class="brand-name">Catena Adventus</div>
+        <div class="brand-sub">Second Sunday of Advent · Year B · 6 December 2026</div>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Sections">
+      <button class="nav-btn on" data-view="readings">The readings</button>
+      <button class="nav-btn" data-view="compare">Compare</button>
+      <button class="nav-btn" data-view="timeline">Timeline</button>
+      <button class="nav-btn" data-view="threads">Threads</button>
+      <button class="nav-btn" data-view="lectio">Lectio</button>
+      <button class="nav-btn" data-view="sources">Sources</button>
+    </nav>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="wreath" aria-hidden="true">
+        <div class="wreath-ring">
+          <div class="candle lit" style="--i:0"><i></i></div>
+          <div class="candle lit" style="--i:1"><i></i></div>
+          <div class="candle" style="--i:2"><i></i></div>
+          <div class="candle" style="--i:3"><i></i></div>
+        </div>
+        <div class="wreath-caption">Two candles of the Advent wreath</div>
+      </div>
+      <p class="eyebrow">Lectionary 5 · 6 December 2026</p>
+      <h1>Catena <em>Adventus</em></h1>
+      <p class="lede">A golden chain of Catholic commentary on one Sunday’s readings — from St. Irenaeus in the second century to Pope Leo XIV. Every quotation is attributed, sourced, and marked as a direct quote.</p>
+      <div class="countdown" id="countdown">
+        <div class="count-num" id="countDays">—</div>
+        <div class="count-label" id="countLabel">until the Second Sunday of Advent</div>
+      </div>
+      <div class="stats" id="stats"></div>
+    </div>
+  </section>
+
+  <main id="main">
+    <section class="view on" id="view-readings">
+      <div class="section-head">
+        <h2>The four readings, verse by verse</h2>
+        <p>Select a reading, then a verse. The commentary on the right is a catena: a chain of Catholic voices on that same line of Scripture. Scripture is quoted from the Douay-Rheims Bible (public domain). The Mass texts themselves are in the New American Bible — <a href="https://bible.usccb.org/bible/readings/120626.cfm">read them at the USCCB</a>.</p>
+      </div>
+      <div class="read-tabs" id="readTabs" role="tablist" aria-label="Readings"></div>
+      <div class="explorer" id="explorer"></div>
+    </section>
+
+    <section class="view" id="view-compare">
+      <div class="section-head">
+        <h2>The same verse, across the centuries</h2>
+        <p>Pick a verse, then listen to a Church Father, a medieval or early-modern commentator, and a modern voice side by side. Where a reading has no voice in one of those bands, the column is left empty rather than padded.</p>
+      </div>
+      <div id="comparePanel"></div>
+    </section>
+
+    <section class="view" id="view-timeline">
+      <div class="section-head">
+        <h2>Fourteen voices, eighteen centuries</h2>
+        <p>From Irenaeus of Lyons, writing around the year 180, to Pope Leo XIV in 2025. Click a name to read that voice on this Sunday’s readings.</p>
+      </div>
+      <div id="timelinePanel"></div>
+    </section>
+
+    <section class="view" id="view-threads">
+      <div class="section-head">
+        <h2>Threads across the four readings</h2>
+        <p>The essays below are ours, written to show how the readings speak to one another. They are labeled as summaries, not as historical quotations. The cards that follow are the sources themselves.</p>
+      </div>
+      <div id="threadsPanel"></div>
+    </section>
+
+    <section class="view" id="view-lectio">
+      <div class="section-head">
+        <h2>Pray with one verse</h2>
+        <p id="lectioIntro"></p>
+      </div>
+      <div id="lectioPanel"></div>
+    </section>
+
+    <section class="view" id="view-sources">
+      <div class="section-head">
+        <h2>How this was made</h2>
+        <p>The bounty asked for verifiable sources, and for a clear line between a quotation and a summary. This page is the method.</p>
+      </div>
+      <div id="sourcesPanel"></div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <p><strong>Catena Adventus</strong> is an open-source project for the Second Sunday of Advent, Year B, 6 December 2026. Scripture from the Douay-Rheims Bible (public domain). Commentary remains the work of its authors, as linked. MIT license.</p>
+    <p><a href="https://github.com/webski101/catena-adventus">Source on GitHub</a> · Built for <a href="https://poidh.xyz/base/bounty/1572">poidh bounty 1572</a></p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
