@@ -33,9 +33,13 @@
   }
 
   function commentsFor(readingId, verse) {
-    return C.commentaries.filter(
-      (c) => c.reading === readingId && c.verses.includes(Number(verse))
-    );
+    return C.commentaries
+      .filter((c) => c.reading === readingId && c.verses.includes(Number(verse)))
+      .sort((a, b) => {
+        const ya = (voiceOf(a.voice) || {}).floruit || a.year || 0;
+        const yb = (voiceOf(b.voice) || {}).floruit || b.year || 0;
+        return ya - yb || a.year - b.year;
+      });
   }
 
   function renderCard(c) {
